@@ -1,6 +1,6 @@
 ## General
 
-* Home
+* [Home](Home)
 
 ## Packages
 
