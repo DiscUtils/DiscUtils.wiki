@@ -4,14 +4,14 @@
 
 ## Packages
 
-* [DiscUtils](DiscUtils)
+* DiscUtils
 
 ### Meta-packages
 
-* DiscUtils.Complete
-* DiscUtils.Containers
-* DiscUtils.FileSystems
-* DiscUtils.Transports
+* [DiscUtils.Complete](DiscUtils.Complete)
+* [DiscUtils.Containers](DiscUtils.Containers)
+* [DiscUtils.FileSystems](DiscUtils.FileSystems)
+* [DiscUtils.Transports](DiscUtils.Transports)
 
 ### Individual packages
 
