@@ -4,7 +4,7 @@
 
 ## Packages
 
-* DiscUtils
+* [DiscUtils](DiscUtils)
 
 ### Meta-packages
 
