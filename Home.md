@@ -16,7 +16,7 @@ DiscUtils has a number of detection helpers. These provide services like "which 
 
 Where `assembly` is the assembly you wish to register. Note that the metapackages have helpers:
 
-    SetupHelper.SetupComplete(); // From LordMike.DiscUtils.Complete
-    SetupHelper.SetupContainers(); // From LordMike.DiscUtils.Containers
-    SetupHelper.SetupFileSystems(); // From LordMike.DiscUtils.FileSystems
-    SetupHelper.SetupTransports(); // From LordMike.DiscUtils.Transports
+    DiscUtils.Complete.SetupHelper.SetupComplete(); // From LordMike.DiscUtils.Complete
+    DiscUtils.Containers.SetupHelper.SetupContainers(); // From LordMike.DiscUtils.Containers
+    DiscUtils.FileSystems.SetupHelper.SetupFileSystems(); // From LordMike.DiscUtils.FileSystems
+    DiscUtils.Transports.SetupHelper.SetupTransports(); // From LordMike.DiscUtils.Transports
