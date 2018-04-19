@@ -1,5 +1,5 @@
 # Complete package
-`Install-Package LordMike.DiscUtils.Complete`
+`Install-Package DiscUtils.Complete`
 
 A complete package including all of the DiscUtils packages. Use this to obtain the same feature set as the original DiscUtils library.
 
