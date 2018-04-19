@@ -1,5 +1,5 @@
 # Containers package
-`Install-Package LordMike.DiscUtils.Containers`
+`Install-Package DiscUtils.Containers`
 
 A package including all of the DiscUtils supported container formats. Use this to get support for all implemented container formats, such as DMG, VHD, VHDX, VMDK, WIM and XVA.
 
