@@ -1,5 +1,5 @@
 # FileSystems package
-`Install-Package LordMike.DiscUtils.FileSystems`
+`Install-Package DiscUtils.FileSystems`
 
 A package including all of the DiscUtils supported filesystems. Use this to get support for all implemented filesystems, such as FAT, NTFS and EXT.
 
